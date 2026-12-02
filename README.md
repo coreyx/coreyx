@@ -63,4 +63,4 @@
 - **Blog & Build Logs:** [coreystruzan.com/blog](https://coreystruzan.com/blog)
 - **LinkedIn:** [in/coreystruzan](https://www.linkedin.com/in/coreystruzan/)
 - **X:** [@coreystruzan](https://x.com/coreystruzan)
-- **YouTube:** [@coreystruzan](https://youtube.com/@CoreyStruzan]
+- **YouTube:** [@coreystruzan](https://youtube.com/@CoreyStruzan)

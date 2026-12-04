@@ -31,8 +31,10 @@
 - **AI / ML Engineering**
 - **Software Engineering**
 - **Game Design & Development**
-- **Filmmaking**
-- **Music Production**
+- **2D + 3D Graphics & Technical Art**
+- **Animation & Motion Graphics**
+- **Video Production & Filmmaking**
+- **Audio & Music Production**
 - **Marketing**
 - **Business**
 

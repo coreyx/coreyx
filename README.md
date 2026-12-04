@@ -7,7 +7,7 @@
 
 ### 🛠️ What I’m Building & Maintaining
 - **[Moongate Games](https://coreystruzan.com/projects/moongate-games)** — Games, systems, build & engine tooling, network replication and online services across Unreal Engine and Unity.
-- **[SpecDevShip](https://specdevship.com)** — Spec-driven discipline and structured agent skills for autonomous AI coding agents (Claude Code, agent frameworks).
+- **[SpecDevShip](https://specdevship.com)** — Spec-driven workflow for autonomous AI coding agents (Claude Code, agent frameworks).
 - **[Agent Session Explorer](https://specdevship.com/agent-session-explorer.html)** — a modern, cross-platform desktop GUI application designed to discover, browse, organize, and export session data from AI-assisted coding and coworking agents.
 - **Stealth Projects** — Autonomous agent architectures and distributed systems.
 - **Open Source:**
